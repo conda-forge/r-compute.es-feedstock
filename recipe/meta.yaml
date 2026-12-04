@@ -1,4 +1,4 @@
-{% set version = "0.2-6" %}
+{% set version = "0.2-7" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/compute.es_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/compute.es/compute.es_{{ version }}.tar.gz
-  sha256: 96ceedb1b1230b427e04b8162c11750bab2a79fd908c3e68be4cf73d145fedbc
+  sha256: bc1b7932ba4d481e65f87608608a9a5c0820e75f5deb19ea7ff92b9a46b9bd54
 
 build:
   number: 0
@@ -39,14 +39,9 @@ test:
 about:
   home: https://acdelre.github.io
   license: GPL-2.0-only
-  summary: Several functions are available for calculating the most widely used effect sizes
-    (ES), along with their variances, confidence intervals and p-values.  The output
-    includes ES's of d (mean difference), g (unbiased estimate of d), r (correlation
-    coefficient), z' (Fisher's z), and OR (odds ratio and log odds ratio). In addition,
-    NNT (number needed to treat), U3, CLES (Common Language Effect Size) and Cliff's
-    Delta are computed. This package uses recommended formulas as described in The Handbook
-    of Research Synthesis and Meta-Analysis (Cooper, Hedges, & Valentine, 2009). A free
-    web application is available at <https://acdelre.github.io/apps/compute_es/>.
+  summary: Several functions are available for calculating the most widely used effect sizes (ES), along with their variances, confidence intervals and p-values.  The output includes ES's of d (mean difference), g (unbiased estimate of d), r (correlation coefficient), z' (Fisher's z), and OR (odds ratio and log odds 
+    ratio). In addition, NNT (number needed to treat), U3, CLES (Common Language Effect Size) and Cliff's Delta are computed. This package uses recommended formulas as described in The Handbook of Research Synthesis and Meta-Analysis (Cooper, Hedges, & Valentine, 2009). A free web application is available at 
+    <https://acdelre.github.io/apps/compute_es/>.
   license_family: GPL2
   license_file:
     - '{{ environ["PREFIX"] }}/lib/R/share/licenses/GPL-2'
