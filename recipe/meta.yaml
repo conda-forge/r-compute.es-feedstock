@@ -3,7 +3,7 @@
 
 package:
   name: r-compute.es
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 96ceedb1b1230b427e04b8162c11750bab2a79fd908c3e68be4cf73d145fedbc
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
